@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Noto+Serif+TC:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cinzel", Georgia, serif;
+  --font-sans: "Noto Serif TC", "PingFang TC", system-ui, sans-serif;
+  
+  --color-brand-paper: #FCFBF9;
+  --color-brand-card: #FFFFFF;
+  --color-brand-dark: #372A20;
+  --color-brand-medium: #785A43;
+  --color-brand-sand: #C7B8AD;
+  --color-brand-soft: #F5EFEB;
+  --color-brand-mist: #FBF9F6;
+}
+
+body {
+  background-color: var(--color-brand-paper);
+  color: var(--color-brand-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  letter-spacing: 0.025em;
+}
+
+/* Custom scrollbars matching the literary theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-paper);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-sand);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-medium);
+}
+
+/* Custom fade transitions */
+.fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

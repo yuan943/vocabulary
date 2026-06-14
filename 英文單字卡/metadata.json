@@ -1,0 +1,6 @@
+{
+  "name": "CEEC 英文單字卡",
+  "description": "一個精緻簡潔、文青風格的 CEEC 英文單字學習與記憶卡網站。採用純粹的白褐配色，具備字彙卡學習、拼寫與選擇測驗、自訂單字本以及發音功能，可完美發布於 GitHub Pages。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
